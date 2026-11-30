@@ -1,0 +1,1 @@
+<?php if(post_password_required()) return; ?><section class="section"><h2><?php esc_html_e('The conversation','sheshop'); ?></h2><?php if(have_comments()): ?><ol><?php wp_list_comments(array('style'=>'ol')); ?></ol><?php the_comments_navigation(); endif; comment_form(); ?></section>

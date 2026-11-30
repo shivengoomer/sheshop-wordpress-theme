@@ -1,0 +1,10 @@
+<?php if (!defined('ABSPATH')) exit; ?>
+<!doctype html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1"><?php wp_head(); ?></head>
+<body <?php body_class(); ?>><?php wp_body_open(); ?><a class="skip-link" href="#main"><?php esc_html_e('Skip to content','sheshop'); ?></a>
+<div class="announcement"><?php echo esc_html(get_theme_mod('sheshop_announcement','A little wardrobe refresh? Discover your next everyday favorite.')); ?></div>
+<header class="site-header"><div class="header-inner wrap">
+<?php if(has_custom_logo()): the_custom_logo(); else: ?><a class="wordmark" href="<?php echo esc_url(home_url('/')); ?>" aria-label="<?php esc_attr_e('SheShop home','sheshop'); ?>">she<span>shop</span><i>.</i></a><?php endif; ?>
+<nav id="primary-menu" class="main-nav" aria-label="<?php esc_attr_e('Main navigation','sheshop'); ?>"><?php wp_nav_menu(array('theme_location'=>'primary','container'=>false,'fallback_cb'=>'sheshop_menu_fallback','depth'=>1)); ?></nav>
+<div class="header-actions"><a href="<?php echo esc_url(home_url('/?s=')); ?>" aria-label="<?php esc_attr_e('Search','sheshop'); ?>"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></a>
+<?php if(function_exists('wc_get_cart_url')): ?><a class="bag-link" href="<?php echo esc_url(wc_get_cart_url()); ?>" aria-label="<?php esc_attr_e('Shopping bag','sheshop'); ?>"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7ZM8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="sheshop-cart-count"><?php echo esc_html(WC()->cart ? WC()->cart->get_cart_contents_count() : 0); ?></span></a><?php endif; ?>
+<button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="<?php esc_attr_e('Toggle navigation','sheshop'); ?>">☰</button></div></div></header>

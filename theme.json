@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {
+          "slug": "burgundy",
+          "color": "#642c3d",
+          "name": "Burgundy"
+        },
+        {
+          "slug": "blush",
+          "color": "#faedeb",
+          "name": "Blush"
+        },
+        {
+          "slug": "ink",
+          "color": "#272323",
+          "name": "Ink"
+        },
+        {
+          "slug": "white",
+          "color": "#ffffff",
+          "name": "White"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "840px",
+      "wideSize": "1260px"
+    }
+  },
+  "styles": {
+    "color": {
+      "text": "#272323",
+      "background": "#ffffff"
+    },
+    "typography": {
+      "fontFamily": "Arial, Helvetica, sans-serif",
+      "fontSize": "16px"
+    }
+  }
+}

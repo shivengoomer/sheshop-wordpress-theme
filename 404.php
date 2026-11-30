@@ -1,0 +1,1 @@
+<?php get_header(); ?><main id="main" class="wrap inner-page empty-state"><p class="eyebrow">A LITTLE DETOUR</p><h1>This page slipped away.</h1><p>Let’s find something you’ll love.</p><a class="button button-dark" href="<?php echo esc_url(home_url('/')); ?>">Back to SheShop</a></main><?php get_footer(); ?>
